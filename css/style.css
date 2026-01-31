@@ -1,0 +1,107 @@
+/* .box1{
+    height: 150px;
+    width: 400px;
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(255, 239, 11);
+    font-size: 25px;
+    box-sizing: border-box;
+
+}
+.box2{
+    max-width: 400px;
+    padding: 10px;
+    margin: 10px;
+    background-color: blue;
+    font-size: 25px;
+    box-sizing: border-box;
+
+} */
+ /* .block{
+    background-color: salmon;
+    padding: 10px;
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+    margin: 10px;
+    display: block;
+ }
+ .inline{
+    background-color: rgb(171, 22, 6);
+    padding: 10px;
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+    margin: 10px;
+    
+ }
+ .inline-block{
+    
+    background-color: rgb(60, 27, 192);
+    padding: 10px;
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+    margin: 10px;
+ }
+.flex{
+        background-color: rgb(6, 171, 22);
+        padding: 10px;
+        color: white;
+        font-size: 25px;
+        font-family: sans-serif;
+        margin: 10px;
+    } */
+     
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main{
+    flex: 1 0 auto;
+}
+nav {
+    background-color: rgb(127, 6, 6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    /* font-size: 20px;
+    color: white;
+    text-align: center; */
+}   
+footer{
+    background-color: rgb(127, 6, 6);
+}
+.footpara{
+    color: white;
+    text-align: center;
+}
+ul{
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+    }
+a{
+    text-decoration: none;
+    color: white;
+} 
+.hero{
+    background-image: url('https://c4.wallpaperflare.com/wallpaper/108/140/869/digital-digital-art-artwork-fantasy-art-drawing-hd-wallpaper-thumb.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    background-attachment: fixed;
+    height: 400px;
+    width: 100%;
+}
